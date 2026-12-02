@@ -24,5 +24,3 @@ frontend/coverage/
 
 # OS
 .DS_Store.coverage
-.DS_Store
-* 2.*
